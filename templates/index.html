@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Adivinar el Número</title>
+    <link rel="stylesheet" href="static/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Adivina el Número</h1>
+        <div class="game-info">
+            <p>Adivina un número entre <strong>1 y 100</strong></p>
+            <p id="attempts-info">Intentos: <span id="attempts">0</span> / <span id="max-attempts">10</span></p>
+        </div>
+
+        <div id="game-area">
+            <button id="start-btn" class="btn btn-primary">Iniciar Juego</button>
+            
+            <div id="game-controls" class="hidden">
+                <div class="input-group">
+                    <input type="number" id="guess-input" min="1" max="100" placeholder="Escribe tu número">
+                    <button id="guess-btn" class="btn btn-success">Adivinar</button>
+                </div>
+                <button id="restart-btn" class="btn btn-secondary">Nuevo Juego</button>
+            </div>
+        </div>
+
+        <div id="message-area">
+            <div id="message" class="message"></div>
+        </div>
+
+        <div id="history-area" class="hidden">
+            <h3>Historial de intentos:</h3>
+            <ul id="history-list"></ul>
+        </div>
+    </div>
+
+    <script src="static/js/script.js"></script>
+</body>
+</html>
